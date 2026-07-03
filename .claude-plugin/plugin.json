@@ -1,7 +1,7 @@
 {
   "name": "semble",
   "displayName": "Semble",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "Connect Claude to Semble — save and connect URLs, build collections, explore the discourse graph, and run deep research over your network.",
   "author": {
     "name": "Cosmik",

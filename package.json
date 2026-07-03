@@ -1,6 +1,6 @@
 {
   "name": "@semble.so/claude-plugin",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "Claude Code plugin for Semble — MCP integration + research and discovery skills",
   "keywords": [
     "claude",

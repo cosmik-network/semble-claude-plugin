@@ -1,6 +1,6 @@
 {
   "name": "semble-mcp-proxy",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "Local stdio↔HTTP bridge to the Semble MCP server for Claude Desktop",
   "type": "module",
   "private": true,

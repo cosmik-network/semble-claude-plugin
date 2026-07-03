@@ -2,7 +2,7 @@
   "dxt_version": "0.1",
   "name": "semble",
   "display_name": "Semble",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "Semble MCP integration for Claude Desktop — save and connect URLs, build collections, and explore the network.",
   "author": {
     "name": "Cosmik",
