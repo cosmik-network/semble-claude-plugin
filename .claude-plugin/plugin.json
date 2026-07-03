@@ -1,0 +1,32 @@
+{
+  "name": "semble",
+  "displayName": "Semble",
+  "version": "1.0.0",
+  "description": "Connect Claude to Semble — save and connect URLs, build collections, explore the discourse graph, and run deep research over your network.",
+  "author": {
+    "name": "Cosmik",
+    "url": "https://cosmik.network"
+  },
+  "homepage": "https://semble.so",
+  "repository": "https://github.com/cosmik-network/semble-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "semble",
+    "cosmik",
+    "atproto",
+    "research",
+    "knowledge-graph",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Semble API Key",
+      "description": "Your Semble API key — find it at https://semble.so/settings/api-keys",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

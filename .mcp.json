@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "semble": {
+      "type": "http",
+      "url": "https://api.semble.so/mcp",
+      "headers": {
+        "X-API-Key": "${user_config.api_key}"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "dxt_version": "0.1",
+  "name": "semble",
+  "display_name": "Semble",
+  "version": "1.0.0",
+  "description": "Semble MCP integration for Claude Desktop — save and connect URLs, build collections, and explore the network.",
+  "author": {
+    "name": "Cosmik",
+    "email": "support@cosmik.network",
+    "url": "https://cosmik.network"
+  },
+  "homepage": "https://semble.so",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server/index.js"],
+      "env": {
+        "SEMBLE_API_KEY": "${user_config.api_key}",
+        "SEMBLE_MCP_URL": "https://api.semble.so/mcp"
+      }
+    }
+  },
+  "user_config": {
+    "api_key": {
+      "type": "string",
+      "title": "Semble API Key",
+      "description": "Your Semble API key — find it at https://semble.so/settings/api-keys",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

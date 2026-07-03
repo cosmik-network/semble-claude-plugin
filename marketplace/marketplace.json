@@ -1,0 +1,22 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "semble-marketplace",
+  "description": "Official Semble plugins for Claude Code",
+  "owner": { "name": "Cosmik", "email": "hello@cosmik.network" },
+  "plugins": [
+    {
+      "name": "semble",
+      "displayName": "Semble",
+      "description": "Full Semble integration: remote MCP server + research and discovery skills",
+      "homepage": "https://semble.so",
+      "repository": "https://github.com/cosmik-network/semble-claude-plugin",
+      "license": "MIT",
+      "keywords": ["semble", "cosmik", "research", "knowledge-graph"],
+      "source": {
+        "source": "npm",
+        "package": "@semble.so/claude-plugin",
+        "version": "^1.0.0"
+      }
+    }
+  ]
+}

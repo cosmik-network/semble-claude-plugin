@@ -1,0 +1,23 @@
+{
+  "name": "@semble.so/claude-plugin",
+  "version": "1.0.0",
+  "description": "Claude Code plugin for Semble — MCP integration + research and discovery skills",
+  "keywords": [
+    "claude",
+    "mcp",
+    "claude-plugin",
+    "semble",
+    "cosmik"
+  ],
+  "homepage": "https://semble.so",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cosmik-network/semble-claude-plugin"
+  },
+  "license": "MIT",
+  "files": [
+    ".claude-plugin/",
+    "skills/",
+    ".mcp.json"
+  ]
+}
