@@ -5,6 +5,6 @@
   "type": "module",
   "private": true,
   "dependencies": {
-    "mcp-remote": "^0.1.0"
+    "@modelcontextprotocol/sdk": "^1.29.0"
   }
 }
